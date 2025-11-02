@@ -5,6 +5,7 @@ import com.nxst.lotaeffects.core.init.EffectInit;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.phys.AABB;
 import net.minecraftforge.event.entity.living.MobEffectEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
@@ -27,6 +28,10 @@ public class ModEvents {
             List<LivingEntity> nearbyEntities = expiredEntity.level().getEntitiesOfClass(LivingEntity.class, area);
 
             for (LivingEntity nearbyEntity : nearbyEntities) {
+                if (nearbyEntity instanceof Player) {
+                    continue;
+                }
+
                 if (nearbyEntity == expiredEntity || !nearbyEntity.isAlive()) {
                     continue;
                 }
@@ -40,6 +45,10 @@ public class ModEvents {
             List<LivingEntity> nearbyEntities = expiredEntity.level().getEntitiesOfClass(LivingEntity.class, area);
 
             for (LivingEntity nearbyEntity : nearbyEntities) {
+                if (nearbyEntity instanceof Player) {
+                    continue;
+                }
+
                 if (nearbyEntity == expiredEntity || !nearbyEntity.isAlive()) {
                     continue;
                 }
