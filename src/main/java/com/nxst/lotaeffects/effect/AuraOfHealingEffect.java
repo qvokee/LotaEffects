@@ -26,7 +26,7 @@ public class AuraOfHealingEffect extends MobEffect {
             List<Player> nearbyPlayers = entity.level().getEntitiesOfClass(Player.class, area);
 
             for (Player player : nearbyPlayers) {
-                player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 40, 0));
+                player.addEffect(new MobEffectInstance(MobEffects.REGENERATION, 60, 0));
             }
         }
         super.applyEffectTick(entity, amplifier);
