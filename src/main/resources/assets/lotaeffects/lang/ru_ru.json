@@ -1,5 +1,6 @@
-{
+﻿{
   "effect.lotaeffects.explosive_freeze": "Взрывная заморозка",
   "effect.lotaeffects.explosive_poison": "Взрывное отравление",
-  "effect.lotaeffects.aura_of_healing": "Аура исцеления"
+  "effect.lotaeffects.aura_of_healing": "Аура исцеления",
+  "effect.lotaeffects.electrization": "Электризация"
 }
